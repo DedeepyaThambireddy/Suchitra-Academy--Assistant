@@ -1,0 +1,20 @@
+# Environment variables (NEVER commit secrets)
+.env
+.env.*
+!.env.example
+
+# Dependencies
+node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+
+# Runtime uploads & logs
+backend/uploads/
+*.log
+
+# OS / Editor
+.DS_Store
+.vscode/
+.idea/

@@ -1,0 +1,1 @@
+Copy 'Suchitra Academy Policies (REVISED).pdf' into this folder and rename it to 'policies.pdf' before running `npm run ingest`.

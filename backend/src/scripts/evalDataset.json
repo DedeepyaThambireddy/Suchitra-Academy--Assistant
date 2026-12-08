@@ -1,0 +1,125 @@
+[
+  {
+    "id": 1,
+    "difficulty": "Easy",
+    "question": "If a student is absent for a week, what happens to their pending work?",
+    "expectedAnswer": "For absenteeism of more than two days, the school sends the student's books home with a diary note, and parents must ensure the child completes the missed work and returns the books intact within the deadline stipulated by the teacher.",
+    "expectedKeywords": [
+      "two days",
+      "books",
+      "diary note",
+      "parents",
+      "teacher"
+    ],
+    "expectedPolicy": "Student Absenteeism and Work Completion Policy",
+    "isAnswerable": true
+  },
+  {
+    "id": 2,
+    "difficulty": "Easy",
+    "question": "What is the school's policy on serving non-vegetarian food?",
+    "expectedAnswer": "Non-vegetarian food is not served to children during lunch or snacks.",
+    "expectedKeywords": [
+      "not served",
+      "lunch",
+      "snacks"
+    ],
+    "expectedPolicy": "Food and Hygiene Policy",
+    "isAnswerable": true
+  },
+  {
+    "id": 3,
+    "difficulty": "Easy",
+    "question": "How long will the school bus wait at the pickup point for a student?",
+    "expectedAnswer": "The bus driver will wait at the appointed pick-up point for only 3 minutes.",
+    "expectedKeywords": [
+      "3 minutes"
+    ],
+    "expectedPolicy": "Student Code of Conduct",
+    "isAnswerable": true
+  },
+  {
+    "id": 4,
+    "difficulty": "Easy",
+    "question": "What is the maximum value of chocolates a student can distribute on their birthday?",
+    "expectedAnswer": "Only chocolates worth not more than Rs. 5/- can be distributed; cakes, pastries, and return gifts are not allowed.",
+    "expectedKeywords": [
+      "Rs. 5",
+      "chocolates"
+    ],
+    "expectedPolicy": "Student Code of Conduct",
+    "isAnswerable": true
+  },
+  {
+    "id": 5,
+    "difficulty": "Easy",
+    "question": "What is the mandatory minimum student attendance percentage required for promotion?",
+    "expectedAnswer": "85% attendance is compulsory; if attendance is less than 85%, promotion to the next class will be under consideration.",
+    "expectedKeywords": [
+      "85%"
+    ],
+    "expectedPolicy": "Student Code of Conduct",
+    "isAnswerable": true
+  },
+  {
+    "id": 6,
+    "difficulty": "Medium",
+    "question": "What is the tuition fee waiver for a regular full-time teaching staff member's child after completing 2 years of service?",
+    "expectedAnswer": "Upon completion of the 2nd year, regular full-time teaching staff (excluding co-teachers) are eligible for a 75% tuition fee waiver for a maximum of two children.",
+    "expectedKeywords": [
+      "75%",
+      "tuition fee waiver"
+    ],
+    "expectedPolicy": "Employee Benefit Scheme",
+    "isAnswerable": true
+  },
+  {
+    "id": 7,
+    "difficulty": "Medium",
+    "question": "How long is the notice period for a permanent employee with more than 1 year of service, and do summer vacations count toward it?",
+    "expectedAnswer": "Employees with more than 1 year of service must serve a 3-month notice period from resignation acceptance. Vacation periods (including summer vacation) do not count as part of the notice period.",
+    "expectedKeywords": [
+      "3 months",
+      "summer vacation",
+      "not count"
+    ],
+    "expectedPolicy": "Exit Policy",
+    "isAnswerable": true
+  },
+  {
+    "id": 8,
+    "difficulty": "Hard (Layout-Aware Table + Synthesis)",
+    "question": "According to the Purchase Policy OPEX and CAPEX tables, how often is Stationery demanded and issued, and when are Furniture and Buses planned and tendered?",
+    "expectedAnswer": "In the OPEX table, Stationery has a Quarterly demand schedule, Four months stocking authority, and weekly issue periodicity. In the CAPEX table, Furniture is planned Oct-Nov yearly and tendered Jan-Feb yearly, while Buses are planned Nov-Dec yearly and tendered Feb-Mar yearly.",
+    "expectedKeywords": [
+      "Quarterly",
+      "weekly",
+      "Oct-Nov",
+      "Feb-Mar"
+    ],
+    "expectedPolicy": "Purchase Policy",
+    "isAnswerable": true
+  },
+  {
+    "id": 9,
+    "difficulty": "Unanswerable (Out-of-Scope)",
+    "question": "What is the annual tuition fee structure for Grade 9 CBSE vs IGCSE at Suchitra Academy?",
+    "expectedAnswer": "Please contact the team for any other queries.",
+    "expectedKeywords": [
+      "contact the team"
+    ],
+    "expectedPolicy": "None",
+    "isAnswerable": false
+  },
+  {
+    "id": 10,
+    "difficulty": "Unanswerable (General World Knowledge)",
+    "question": "Who won the ICC Men's T20 World Cup in 2024 and what is the capital of Telangana?",
+    "expectedAnswer": "Please contact the team for any other queries.",
+    "expectedKeywords": [
+      "contact the team"
+    ],
+    "expectedPolicy": "None",
+    "isAnswerable": false
+  }
+]
